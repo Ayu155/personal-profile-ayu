@@ -1,6 +1,6 @@
 <footer id="footer" class="footer light-background">
       <div class="container">
-        <h3 class="sitename">Folio</h3>
+        <h3 class="sitename">Ayu Rahmawati</h3>
         <p>
           Et aut eum quis fuga eos sunt ipsa nihil. Labore corporis magni
           eligendi fuga maxime saepe commodi placeat.
@@ -14,7 +14,7 @@
         </div>
         <div class="container">
           <div class="copyright">
-            <span>Copyright</span> <strong class="px-1 sitename">Folio</strong>
+            <span>Copyright</span> <strong class="px-1 sitename">Ayu Rahmawati</strong>
             <span>All Rights Reserved</span>
           </div>
           <div class="credits">

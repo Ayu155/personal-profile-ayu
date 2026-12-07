@@ -23,11 +23,11 @@
       rel="stylesheet"
     />
     <link
-      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      href="visitor/template/assets/vendor/bootstrap-icons/bootstrap-icons.css"
       rel="stylesheet"
     />
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="visitor/template/assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link href="visitor/template/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
     <link
       href="visitor/template/assets/vendor/glightbox/css/glightbox.min.css"
       rel="stylesheet"
